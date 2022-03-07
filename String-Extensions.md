@@ -1,6 +1,6 @@
 ## [AllCharactersSame](#AllCharactersSame)
-#### [EN] In this extension, the check is made if all the characters present are the same.
-#### [PT-BR] Nesta extensão, a verificação é feita se todos os caracteres presentes são iguais.
+[EN] In this extension, the check is made if all the characters present are the same.  
+[PT-BR] Nesta extensão, a verificação é feita se todos os caracteres presentes são iguais.
 
 ```C#
 public void test()
@@ -21,8 +21,8 @@ public void test()
 &nbsp;
 
 ## [Base64Decode](#Base64Decode)
-#### [EN] In this extension it is possible to convert a String (Base64) to a String (plain text).
-#### [PT-BR] Nesta extensão é possível converter uma String (Base64) para uma String (texto simples).
+[EN] In this extension it is possible to convert a String (Base64) to a String (plain text).  
+[PT-BR] Nesta extensão é possível converter uma String (Base64) para uma String (texto simples).
 
 ```C#
 public void test()
@@ -39,8 +39,8 @@ public void test()
 &nbsp;
 
 ## [Base64Encode](#Base64Encode)
-#### [EM] In this extension it is possible to convert a String (plain text) to a String (Base64).
-#### [PT-BR] Nesta extensão é possível converter uma String (texto simples) para uma String (Base64).
+[EM] In this extension it is possible to convert a String (plain text) to a String (Base64).  
+[PT-BR] Nesta extensão é possível converter uma String (texto simples) para uma String (Base64).
 
 ```C#
 public void test()
@@ -57,8 +57,8 @@ public void test()
 &nbsp;
 
 ## [Contains](#Contains)
-#### [EN] In this extension, it checks if any of the informed items exists in the String.
-#### [PT-BR] Nesta extensão, verifica se algum dos itens informados existe na String.
+[EN] In this extension, it checks if any of the informed items exists in the String.  
+[PT-BR] Nesta extensão, verifica se algum dos itens informados existe na String.
 
 ```C#
 public void test()
@@ -79,8 +79,8 @@ public void test()
 &nbsp;
 
 ## [HasMoreThanOneWord](#HasMoreThanOneWord)
-#### [EN] In this extension, it checks if there is more than one word in the String.
-#### [PT-BR] Nesta extensão, verifica se há mais de uma palavra na String.
+[EN] In this extension, it checks if there is more than one word in the String.  
+[PT-BR] Nesta extensão, verifica se há mais de uma palavra na String.
 
 ```C#
 public void test()
@@ -101,8 +101,8 @@ public void test()
 &nbsp;
 
 ## [HexadecimalDecode](#HexadecimalDecode)
-#### [EN] In this extension, converts a Hexadecimal to String (Plain Text).
-#### [PT-BR] Nesta extensão, converte um Hexadecimal para String (Texto Simples).
+[EN] In this extension, converts a Hexadecimal to String (Plain Text).  
+[PT-BR] Nesta extensão, converte um Hexadecimal para String (Texto Simples).
 
 ```C#
 public void test()
@@ -117,8 +117,8 @@ public void test()
 &nbsp;
 
 ## [HexadecimalEncode](#HexadecimalEncode)
-#### [EN] In this extension, converts a String (Plain Text) to Hexadecimal.
-#### [PT-BR] Nesta extensão, converte uma String (Texto Simples) para Hexadecimal.
+[EN] In this extension, converts a String (Plain Text) to Hexadecimal.  
+[PT-BR] Nesta extensão, converte uma String (Texto Simples) para Hexadecimal.
 
 ```C#
 public void test()
@@ -133,8 +133,8 @@ public void test()
 &nbsp;
 
 ## [IsNullOrEmptyOrWhiteSpace](#IsNullOrEmptyOrWhiteSpace)
-#### [EN] In this extension, it checks if the String is null, empty or contains white space.
-#### [PT-BR] Nesta extensão, verifica se a String é nula, vazia ou contém espaços em branco.
+[EN] In this extension, it checks if the String is null, empty or contains white space.  
+[PT-BR] Nesta extensão, verifica se a String é nula, vazia ou contém espaços em branco.
 
 ```C#
 public void test()
@@ -155,8 +155,8 @@ public void test()
 &nbsp;
 
 ## [OnlyNumbers](#OnlyNumbers)
-#### [EN] In this extension, removes all non-numeric characters.
-#### [PT-BR] Nesta extensão, remove todos os caracteres não numéricos.
+[EN] In this extension, removes all non-numeric characters.  
+[PT-BR] Nesta extensão, remove todos os caracteres não numéricos.
 
 ```C#
 public void test()
@@ -171,8 +171,8 @@ public void test()
 &nbsp;
 
 ## [Remove](#Remove)
-#### [EN] In this extension, removes the informed text from the String.
-#### [PT-BR] Nesta extensão, remove o texto informado da String.
+[EN] In this extension, removes the informed text from the String.  
+[PT-BR] Nesta extensão, remove o texto informado da String.
 
 ```C#
 public void test()
@@ -188,8 +188,8 @@ public void test()
 &nbsp;
 
 ## [ToDateTime](#ToDateTime)
-#### [EN] In this extension, converts the String to a DateTime. If unable to convert an exception will be thrown.
-#### [PT-BR] Nesta extensão, converte a String em um DateTime. Se não for possível converter uma exceção será lançada.
+[EN] In this extension, converts the String to a DateTime. If unable to convert an exception will be thrown.  
+[PT-BR] Nesta extensão, converte a String em um DateTime. Se não for possível converter uma exceção será lançada.
 
 ```C#
 public void test()
@@ -203,8 +203,8 @@ public void test()
 &nbsp;
 
 ## [ToInt](#ToInt)
-#### [EN] In this extension, converts the String to a Integer. If unable to convert an exception will be thrown.
-#### [PT-BR] Nesta extensão, converte a String em um Inteiro. Se não for possível converter uma exceção será lançada.
+[EN] In this extension, converts the String to a Integer. If unable to convert an exception will be thrown.  
+[PT-BR] Nesta extensão, converte a String em um Inteiro. Se não for possível converter uma exceção será lançada.
 
 ```C#
 public void test()
@@ -218,8 +218,8 @@ public void test()
 &nbsp;
 
 ## [ToLong](#ToLong)
-#### [EN] In this extension, converts the String to a Long. If unable to convert an exception will be thrown.
-#### [PT-BR] Nesta extensão, converte a String em um Longo. Se não for possível converter uma exceção será lançada.
+[EN] In this extension, converts the String to a Long. If unable to convert an exception will be thrown.  
+[PT-BR] Nesta extensão, converte a String em um Longo. Se não for possível converter uma exceção será lançada.
 
 ```C#
 public void test()
@@ -233,8 +233,8 @@ public void test()
 &nbsp;
 
 ## [ToShort](#ToShort)
-#### [EN] In this extension, converts the String to a Short. If unable to convert an exception will be thrown.
-#### [PT-BR] Nesta extensão, converte a String em um Curto. Se não for possível converter uma exceção será lançada.
+[EN] In this extension, converts the String to a Short. If unable to convert an exception will be thrown.  
+[PT-BR] Nesta extensão, converte a String em um Curto. Se não for possível converter uma exceção será lançada.
 
 ```C#
 public void test()
@@ -248,8 +248,8 @@ public void test()
 &nbsp;
 
 ## [ToNullableDateTime](#ToNullableDateTime)
-#### [EN] In this extension, converts the String to a Nullable DateTime. If unable to convert, a null Nullable DateTime is returned.
-#### [PT-BR] Nesta extensão, converte a String em um "Nullable DateTime". Se não puder converter, um "Nullable DateTime" nulo é retornado.
+[EN] In this extension, converts the String to a Nullable DateTime. If unable to convert, a null Nullable DateTime is returned.  
+[PT-BR] Nesta extensão, converte a String em um "Nullable DateTime". Se não puder converter, um "Nullable DateTime" nulo é retornado.
 
 ```C#
 public void test()
@@ -263,8 +263,8 @@ public void test()
 &nbsp;
 
 ## [ToNullableInt](#ToNullableInt)
-#### [EN] In this extension, converts the String to a Nullable Integer. If unable to convert, a null Nullable Integer is returned.
-#### [PT-BR] Nesta extensão, converte a String em um "Nullable Inteiro". Se não puder converter, um "Nullable Inteiro" nulo é retornado.
+[EN] In this extension, converts the String to a Nullable Integer. If unable to convert, a null Nullable Integer is returned.  
+[PT-BR] Nesta extensão, converte a String em um "Nullable Inteiro". Se não puder converter, um "Nullable Inteiro" nulo é retornado.
 
 ```C#
 public void test()
@@ -278,8 +278,8 @@ public void test()
 &nbsp;
 
 ## [ToNullableLong](#ToNullableLong)
-#### [EN] In this extension, converts the String to a Nullable Long. If unable to convert, a null Nullable Long is returned.
-#### [PT-BR] Nesta extensão, converte a String em um "Nullable Longo". Se não puder converter, um "Nullable Longo" nulo é retornado.
+[EN] In this extension, converts the String to a Nullable Long. If unable to convert, a null Nullable Long is returned.  
+[PT-BR] Nesta extensão, converte a String em um "Nullable Longo". Se não puder converter, um "Nullable Longo" nulo é retornado.
 
 ```C#
 public void test()
@@ -293,8 +293,8 @@ public void test()
 &nbsp;
 
 ## [ToNullableShort](#ToNullableShort)
-#### [EN] In this extension, converts the String to a Nullable Short. If unable to convert, a null Nullable Short is returned.
-#### [PT-BR] Nesta extensão, converte a String em um "Nullable Short". Se não puder converter, um "Nullable Short" nulo é retornado.
+[EN] In this extension, converts the String to a Nullable Short. If unable to convert, a null Nullable Short is returned.  
+[PT-BR] Nesta extensão, converte a String em um "Nullable Short". Se não puder converter, um "Nullable Short" nulo é retornado.
 
 ```C#
 public void test()

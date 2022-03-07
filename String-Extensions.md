@@ -1,4 +1,4 @@
-### AllCharactersSame
+### [AllCharactersSame](#AllCharactersSame)
 #### [EN] In this extension, the check is made if all the characters present are the same.
 #### [PT-BR] Nesta extensão, a verificação é feita se todos os caracteres presentes são iguais.
 

@@ -1,10 +1,4 @@
-## [AllCharactersSame](#AllCharactersSame)
-## [Base64Decode](#Base64Decode)
-## [Base64Encode](#Base64Encode)
-## [Contains](#Contains)
-## [HasMoreThanOneWord](#HasMoreThanOneWord)
-## [HexadecimalDecode](#HexadecimalDecode)
-## [HexadecimalEncode](#HexadecimalEncode)### AllCharactersSame
+### AllCharactersSame
 #### [EN] In this extension, the check is made if all the characters present are the same.
 #### [PT-BR] Nesta extensão, a verificação é feita se todos os caracteres presentes são iguais.
 
@@ -310,16 +304,3 @@ public void test()
     // 123
 }
 ```
-## [IsNullOrEmptyOrWhiteSpace](#IsNullOrEmptyOrWhiteSpace)
-## [OnlyNumbers](#OnlyNumbers)
-## [Remove](#Remove)
-## [ToDateTime](#ToDateTime)
-## [ToInt](#ToInt)
-## [ToLong](#ToLong)
-## [ToShort](#ToShort)
-## [ToNullableDateTime](#ToNullableDateTime)
-## [ToNullableInt](#ToNullableInt)
-## [ToNullableLong](#ToNullableLong)
-## [ToNullableShort](#ToNullableShort)
-
-&nbsp;

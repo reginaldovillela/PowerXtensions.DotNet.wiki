@@ -20,7 +20,7 @@ public void test()
 
 &nbsp;
 
-### Base64Decode
+## [Base64Decode](#Base64Decode)
 #### [EN] In this extension it is possible to convert a String (Base64) to a String (plain text).
 #### [PT-BR] Nesta extensão é possível converter uma String (Base64) para uma String (texto simples).
 
@@ -38,7 +38,7 @@ public void test()
 
 &nbsp;
 
-### Base64Encode
+## [Base64Encode](#Base64Encode)
 #### [EM] In this extension it is possible to convert a String (plain text) to a String (Base64).
 #### [PT-BR] Nesta extensão é possível converter uma String (texto simples) para uma String (Base64).
 
@@ -56,7 +56,7 @@ public void test()
 
 &nbsp;
 
-### Contains
+## [Contains](#Contains)
 #### [EN] In this extension, it checks if any of the informed items exists in the String.
 #### [PT-BR] Nesta extensão, verifica se algum dos itens informados existe na String.
 
@@ -78,7 +78,7 @@ public void test()
 
 &nbsp;
 
-### HasMoreThanOneWord
+## [HasMoreThanOneWord](#HasMoreThanOneWord)
 #### [EN] In this extension, it checks if there is more than one word in the String.
 #### [PT-BR] Nesta extensão, verifica se há mais de uma palavra na String.
 
@@ -100,7 +100,7 @@ public void test()
 
 &nbsp;
 
-### HexadecimalDecode
+## [HexadecimalDecode](#HexadecimalDecode)
 #### [EN] In this extension, converts a Hexadecimal to String (Plain Text).
 #### [PT-BR] Nesta extensão, converte um Hexadecimal para String (Texto Simples).
 
@@ -116,7 +116,7 @@ public void test()
 
 &nbsp;
 
-### HexadecimalEncode
+## [HexadecimalEncode](#HexadecimalEncode)
 #### [EN] In this extension, converts a String (Plain Text) to Hexadecimal.
 #### [PT-BR] Nesta extensão, converte uma String (Texto Simples) para Hexadecimal.
 
@@ -132,7 +132,7 @@ public void test()
 
 &nbsp;
 
-### IsNullOrEmptyOrWhiteSpace
+## [IsNullOrEmptyOrWhiteSpace](#IsNullOrEmptyOrWhiteSpace)
 #### [EN] In this extension, it checks if the String is null, empty or contains white space.
 #### [PT-BR] Nesta extensão, verifica se a String é nula, vazia ou contém espaços em branco.
 
@@ -154,7 +154,7 @@ public void test()
 
 &nbsp;
 
-### OnlyNumbers
+## [OnlyNumbers](#OnlyNumbers)
 #### [EN] In this extension, removes all non-numeric characters.
 #### [PT-BR] Nesta extensão, remove todos os caracteres não numéricos.
 
@@ -170,7 +170,7 @@ public void test()
 
 &nbsp;
 
-### Remove
+## [Remove](#Remove)
 #### [EN] In this extension, removes the informed text from the String.
 #### [PT-BR] Nesta extensão, remove o texto informado da String.
 
@@ -187,7 +187,7 @@ public void test()
 
 &nbsp;
 
-### ToDateTime
+## [ToDateTime](#ToDateTime)
 #### [EN] In this extension, converts the String to a DateTime. If unable to convert an exception will be thrown.
 #### [PT-BR] Nesta extensão, converte a String em um DateTime. Se não for possível converter uma exceção será lançada.
 
@@ -202,7 +202,7 @@ public void test()
 
 &nbsp;
 
-### ToInt
+## [ToInt](#ToInt)
 #### [EN] In this extension, converts the String to a Integer. If unable to convert an exception will be thrown.
 #### [PT-BR] Nesta extensão, converte a String em um Inteiro. Se não for possível converter uma exceção será lançada.
 
@@ -217,7 +217,7 @@ public void test()
 
 &nbsp;
 
-### ToLong
+## [ToLong](#ToLong)
 #### [EN] In this extension, converts the String to a Long. If unable to convert an exception will be thrown.
 #### [PT-BR] Nesta extensão, converte a String em um Longo. Se não for possível converter uma exceção será lançada.
 
@@ -232,7 +232,7 @@ public void test()
 
 &nbsp;
 
-### ToShort
+## [ToShort](#ToShort)
 #### [EN] In this extension, converts the String to a Short. If unable to convert an exception will be thrown.
 #### [PT-BR] Nesta extensão, converte a String em um Curto. Se não for possível converter uma exceção será lançada.
 
@@ -247,7 +247,7 @@ public void test()
 
 &nbsp;
 
-### ToNullableDateTime
+## [ToNullableDateTime](#ToNullableDateTime)
 #### [EN] In this extension, converts the String to a Nullable DateTime. If unable to convert, a null Nullable DateTime is returned.
 #### [PT-BR] Nesta extensão, converte a String em um "Nullable DateTime". Se não puder converter, um "Nullable DateTime" nulo é retornado.
 
@@ -262,7 +262,7 @@ public void test()
 
 &nbsp;
 
-### ToNullableInt
+## [ToNullableInt](#ToNullableInt)
 #### [EN] In this extension, converts the String to a Nullable Integer. If unable to convert, a null Nullable Integer is returned.
 #### [PT-BR] Nesta extensão, converte a String em um "Nullable Inteiro". Se não puder converter, um "Nullable Inteiro" nulo é retornado.
 
@@ -277,7 +277,7 @@ public void test()
 
 &nbsp;
 
-### ToNullableLong
+## [ToNullableLong](#ToNullableLong)
 #### [EN] In this extension, converts the String to a Nullable Long. If unable to convert, a null Nullable Long is returned.
 #### [PT-BR] Nesta extensão, converte a String em um "Nullable Longo". Se não puder converter, um "Nullable Longo" nulo é retornado.
 
@@ -292,7 +292,7 @@ public void test()
 
 &nbsp;
 
-### ToNullableShort
+## [ToNullableShort](#ToNullableShort)
 #### [EN] In this extension, converts the String to a Nullable Short. If unable to convert, a null Nullable Short is returned.
 #### [PT-BR] Nesta extensão, converte a String em um "Nullable Short". Se não puder converter, um "Nullable Short" nulo é retornado.
 

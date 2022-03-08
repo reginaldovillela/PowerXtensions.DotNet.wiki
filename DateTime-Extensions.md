@@ -1,3 +1,20 @@
+## [DifferenceInDaysBetweenDates](#DifferenceInDaysBetweenDates)
+**[EN]** In this extension, calculates the difference in days between dates. It is possible to ignore weekends in the count.  
+**[PT-BR]** Nesta extensão, calcula a diferença de dias entre as datas. É possível ignorar os finais de semana na contagem.
+
+```C#
+public void test()
+{
+    var initialDate = new DateTime(2022, 1, 1);
+    var endDate = new DateTime(2022, 1, 20);
+
+    Console.WriteLine(initialDate.DifferenceInDaysBetweenDates(endDate, false));
+    // 19
+}
+```
+
+&nbsp;
+
 ## [IsWeekend](#IsWeekend)
 **[EN]** In this extension, checks if the date is weekend.  
 **[PT-BR]** Nesta extensão, verifica se a data é final de semana.
@@ -103,3 +120,17 @@ public void test()
 ```
 
 &nbsp;
+
+## [YearsOld](#YearsOld)
+**[EN]** In this extension, calculate Age.  
+**[PT-BR]** Nesta extensão, calcula a idade.
+
+```C#
+public void test()
+{
+    var dt = new DateTime(1955, 10, 28);
+
+    Console.WriteLine(dt.YearsOld());
+    // 66
+}
+```
